@@ -60,6 +60,10 @@ This does not change when an item is picked up.
 
 When on the space ship, the green arrow will always show if a future upgrade needs the resource.
 
+[h1]Change Log[/h1]
+
+See [url=https://github.com/NBKRedSpy/QM_ShowUpgradeResources/blob/main/CHANGELOG.md]CHANGELOG.md[/url]
+
 [h1]Support[/h1]
 
 If you enjoy my mods and want to buy me a coffee, check out my [url=https://ko-fi.com/nbkredspy71915]Ko-Fi[/url] page.
