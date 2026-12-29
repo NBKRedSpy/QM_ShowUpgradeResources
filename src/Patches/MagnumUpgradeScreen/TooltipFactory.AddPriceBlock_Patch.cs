@@ -7,11 +7,16 @@ using System.Text;
 using System.Threading.Tasks;
 using UnityEngine;
 
-namespace QM_ShowUpgradeResources
+namespace QM_ShowUpgradeResources.Patches.MagnumUpgradeScreen
 {
     [HarmonyPatch(typeof(TooltipFactory), nameof(TooltipFactory.AddPriceBlock))]
     public static class Tooltip_SetPriceBlock_Patch
     {
+        public static bool Prepare()
+        {
+            return Plugin.Config.ShowTotalNeededResources;
+        }
+
         public static void Postfix(TooltipFactory __instance, string itemId)
         {
             if (!Plugin.NeededResourceData.UnpurchasedUpgradesRequiresItem(itemId, out int neededCount))
@@ -21,7 +26,7 @@ namespace QM_ShowUpgradeResources
 
             int inventoryCount = ItemInteractionSystem.Count(__instance._state.Get<Mercenaries>(), __instance.MagnumCargo, itemId);
 
-            int surplus =  inventoryCount - neededCount;
+            int surplus = inventoryCount - neededCount;
 
             Color neededColor = surplus < 0 ? Colors.White : Colors.AltGreen;
 

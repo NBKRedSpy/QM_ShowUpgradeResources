@@ -3,9 +3,19 @@
 
 Ever been in the dungeon and trying to remember if a resource is still needed for Magnum upgrades, but don't want to hover every single item?
 
-This mod adds a green arrow to the item's icon, and changes the "needed" with more information.
+This mod adds a green arrow to the item's icon, and changes the "needed" to show the delta of the amount needed.
 
-[h1]Formatting:[/h1]
+The extra "needed" text shows the delta for the needed resources.  See the Needed Extra Info section below.
+
+[h1]Needed Extra Info:[/h1]
+
+This shows the +/- delta for a needed resource. Can be disabled in the config.
+
+
+
+This allows the user to quickly see how much of a resource is still needed or the over supply without having to do the math for every item.
+
+For example, when looking at the magnum upgrades to determine if an item should be held onto until a more important upgrade is purchased.
 
 The text format is (Still Needed Amount) Inventory Count / All upgrades needed count
 [table]
@@ -22,11 +32,19 @@ The text format is (Still Needed Amount) Inventory Count / All upgrades needed c
 [/td]
 [td]Needs one more
 [/td]
-[td]Yellow
+[td]White
 [/td]
 [/tr]
 [tr]
-[td](+4) 10/6
+[td](0) 5/5
+[/td]
+[td]No surplus
+[/td]
+[td]Green
+[/td]
+[/tr]
+[tr]
+[td](+3) 9/6
 [/td]
 [td]Has four more than required
 [/td]

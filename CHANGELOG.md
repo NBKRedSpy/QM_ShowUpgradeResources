@@ -1,4 +1,7 @@
 # Change Log
+## 1.2.0
+* Added a delta of how many of an item is needed.
+
 ## 1.1.0
 * Changed formatting to include a delta.  Ex:  "(-1) 4/5"
 * Colors the amount needed number if more are required.
